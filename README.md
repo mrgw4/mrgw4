@@ -4,7 +4,7 @@ I'm a software engineer trained at the University of Canterbury, interested in s
 
 ## Featured Projects
 
-### MFlix — Full-Stack Movie Application
+### Mosaic — Full-Stack Movie Application
 
 A movie discovery application built around a REST API, with separate React and Angular frontend implementations.
 
